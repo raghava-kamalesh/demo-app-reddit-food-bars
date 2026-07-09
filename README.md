@@ -1,6 +1,6 @@
 # demo-app-reddit-food-bars
 
-Demo app for Cursor ADM training (Reddit / food bars concept).
+Demo app for Cursor ADM training (Reddit / food bars concept). This is a small test change for a PR against the memory card match game branch.
 
 ## Cloud agents
 
